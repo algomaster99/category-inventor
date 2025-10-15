@@ -1,14 +1,15 @@
 package main
 
 import (
-	"category-finder/llm"
-	"category-finder/logs"
-	"category-finder/prompts"
 	"context"
 	"flag"
 	"fmt"
 	"log"
 	"os"
+
+	"github.com/algomaster99/category-inventor/llm"
+	"github.com/algomaster99/category-inventor/logs"
+	"github.com/algomaster99/category-inventor/prompts"
 
 	"github.com/google/oss-rebuild/tools/ctl/pipe"
 	"github.com/pkg/errors"

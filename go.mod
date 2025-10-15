@@ -1,4 +1,4 @@
-module category-finder
+module github.com/algomaster99/category-inventor
 
 go 1.24.7
 
